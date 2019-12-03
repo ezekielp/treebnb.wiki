@@ -1,0 +1,64 @@
+# `users`
+
+| Column | Data type | Constraints, etc. |
+| ------ | --------- | ----------------- |
+| id | integer | not null, primary key |
+| username | string | not null, indexed, unique |
+| email	| string | not null, indexed, unique |
+| password_digest | string | not null |
+| session_token	| string | not null, indexed, unique |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
+# `treehouses`
+
+| Column | Data type | Constraints, etc. |
+| ------ | --------- | ----------------- |
+| id	 | integer | not null, primary key |
+| name | string | not null, indexed |
+| owner_id | integer | not null, indexed |
+| address | string | not null, unique |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index on `name`
+* index on `owner_id`
+* `owner_id` references `users`
+
+# `bookings`
+
+| Column | Data type | Constraints, etc. |
+| ------ | --------- | ----------------- |
+| id	 | integer | not null, primary key |
+| treehouse_id | integer | not null, indexed |
+| guest_id | integer | not null, indexed |
+| start_date | datetime | not null |
+| end_date | datetime | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index on `treehouse_id`
+* `treehouse_id` references `treehouses`
+* index on `guest_id`
+* `guest_id` references `users`
+
+# `reviews`
+
+| Column | Data type | Constraints, etc. |
+| ------ | --------- | ----------------- |
+| id	 | integer | not null, primary key |
+| title | string | not null |
+| body | string | not null |
+| treehouse_id | integer | not null, indexed |
+| reviewer_id | integer | not null, indexed |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* index on `treehouse_id`
+* `treehouse_id` references `treehouses`
+* index on `reviewer_id`
+* `reviewer_id` references `users`
