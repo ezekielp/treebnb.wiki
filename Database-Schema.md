@@ -1,4 +1,4 @@
-# `users`
+## `users`
 
 | Column | Data type | Constraints, etc. |
 | ------ | --------- | ----------------- |
@@ -14,7 +14,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-# `treehouses`
+## `treehouses`
 
 | Column | Data type | Constraints, etc. |
 | ------ | --------- | ----------------- |
@@ -29,7 +29,7 @@
 * index on `owner_id`
 * `owner_id` references `users`
 
-# `bookings`
+## `bookings`
 
 | Column | Data type | Constraints, etc. |
 | ------ | --------- | ----------------- |
@@ -46,7 +46,7 @@
 * index on `guest_id`
 * `guest_id` references `users`
 
-# `reviews`
+## `reviews`
 
 | Column | Data type | Constraints, etc. |
 | ------ | --------- | ----------------- |
