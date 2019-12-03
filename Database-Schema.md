@@ -58,7 +58,6 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* index on `treehouse_id`
 * `treehouse_id` references `treehouses`
-* index on `reviewer_id`
 * `reviewer_id` references `users`
+// No need to index on `treehouse_id` or `reviewer_id` because earlier indexes do so for us.
