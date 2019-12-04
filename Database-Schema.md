@@ -24,7 +24,7 @@
 | `owner_id` | integer | not null, indexed |
 | `address` | string | not null, unique |
 | `created_at` | datetime | not null |
-| updated_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * index on `name`
 * index on `owner_id`
