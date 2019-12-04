@@ -23,6 +23,7 @@
 | `description` | string | not null |
 | `owner_id` | integer | not null, indexed |
 | `address` | string | not null, unique |
+| `img_url` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
