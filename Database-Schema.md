@@ -20,6 +20,7 @@
 | ------ | --------- | ----------------- |
 | `id` | integer | not null, primary key |
 | `name` | string | not null, indexed |
+| `description` | string | not null |
 | `owner_id` | integer | not null, indexed |
 | `address` | string | not null, unique |
 | `created_at` | datetime | not null |
