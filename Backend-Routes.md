@@ -1,29 +1,27 @@
 ## HTML
-***
 * `GET` / `StaticPagesController#root`
 
 ## API Endpoints
-***
 
-## `users`
+### `users`
 * `POST /api/users` - sign up
 
-## `session`
+### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-## `treehouses`
+### `treehouses`
 * `GET /api/treehouses` - returns relevant treehouses (filtered by `data` / `params`)
 * `GET /api/treehouses/:id` - returns a treehouse
 * `POST /api/treehouses` - creates a treehouse
 * `PATCH /api/treehouses/:id` - edits a treehouse
 * `DELETE /api/treehouses/:id` - removes a treehouse
 
-## `bookings`
+### `bookings`
 * `POST /api/bookings` - creates a booking
 * `DELETE /api/bookings` - removes a booking
 
-## `reviews`
+### `reviews`
 * `POST /api/reviews` - creates a review
 * `PATCH /api/reviews/:id` - edits a review
 * `DELETE /api/reviews` - removes a review
