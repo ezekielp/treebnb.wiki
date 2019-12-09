@@ -9,8 +9,6 @@ Treebnb is a clone of Airbnb that will allow users to view, list, reserve, and r
 
 ### 3. Treehouses (12/11/19, 2 days)
 * Users can view listed treehouses to book
-* Logged-in users can list a treehouse for booking
-* Logged-in users can edit an existing treehouse they have listed
 
 ### 4. Bookings (12/13/19, 2 days)
 * Logged-in users can book a treehouse
