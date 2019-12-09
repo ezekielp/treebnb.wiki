@@ -23,7 +23,10 @@
 | `description` | string | not null |
 | `owner_id` | integer | not null, indexed |
 | `address` | string | not null, unique |
+| `lat` | float | not null |
+| `lng` | float | not null |
 | `img_url` | string | not null |
+| `price` | float | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -55,6 +58,7 @@
 | `id` | integer | not null, primary key |
 | `title` | string | not null |
 | `body` | string | not null |
+| `rating` | integer | not null |
 | `treehouse_id` | integer | not null, indexed |
 | `reviewer_id` | integer | not null, indexed |
 | `created_at` | datetime | not null |
