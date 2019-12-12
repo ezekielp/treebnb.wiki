@@ -14,9 +14,6 @@
 ### `treehouses`
 * `GET /api/treehouses` - returns relevant treehouses (filtered by `data` / `params`)
 * `GET /api/treehouses/:id` - returns a treehouse
-* `POST /api/treehouses` - creates a treehouse
-* `PATCH /api/treehouses/:id` - edits a treehouse
-* `DELETE /api/treehouses/:id` - removes a treehouse
 
 ### `bookings`
 * `GET /api/bookings/:id` - returns a booking
