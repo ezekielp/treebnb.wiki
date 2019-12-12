@@ -24,9 +24,5 @@ The following routes, defined in App, will render components between NavBar and 
             * `ReviewForm`
             * `ReviewIndex`
                 * `ReviewIndexItem`
-* `/treehouses/new`
-    * `TreehouseForm`
 * `/treehouses/:treehouseId`
     * `TreehouseShow`
- * `/treehouses/:treehouseId/edit`
-    * `TreehouseForm`
